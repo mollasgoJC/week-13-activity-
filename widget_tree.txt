@@ -1,0 +1,30 @@
+WIDGET TREE – J.A.JO WELCOME / LOGIN SCREEN
+
+JajoApp (custom StatelessWidget)
+└── MaterialApp
+    └── WelcomeScreen (custom StatelessWidget)
+        └── Scaffold
+            └── SafeArea
+                └── LayoutBuilder
+                    └── Column
+                        ├── Container (dark teal header)
+                        │   └── Text: Welcome
+                        └── Expanded
+                            └── Container (light blue rounded panel)
+                                └── SingleChildScrollView
+                                    └── Column
+                                        ├── Center > Container (white rounded bar)
+                                        ├── Text: Username Or Email
+                                        ├── StaticInputField (email)
+                                        │   └── Container > Row > Text
+                                        ├── Text: Password
+                                        ├── StaticInputField (password)
+                                        │   └── Container > Row > Text + Icon
+                                        ├── Center > Container > Text: Log In
+                                        ├── Center > Text: Forgot Password?
+                                        ├── Center > Text: Sign Up
+                                        └── Center > Text.rich: account prompt
+
+child = one widget; children = a list of widgets.
+Custom StatelessWidgets: JajoApp, WelcomeScreen, StaticInputField.
+This screen is static; login, inputs, and text actions are not functional.
